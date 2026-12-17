@@ -18,6 +18,7 @@ public class UpdatePointCmd implements Command {
 		oldState.setX(point.getX());
 		oldState.setY(point.getY());
 		oldState.setColor(point.getColor());
+		//oldState = point.clone();
 		
 		point.setX(newState.getX());
 		point.setY(newState.getY());

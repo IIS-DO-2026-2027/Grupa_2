@@ -19,6 +19,7 @@ public class UpdateLineCmd implements Command {
 		oldState.getEndPoint().setX(line.getEndPoint().getX());
 		oldState.getEndPoint().setY(line.getEndPoint().getY());
 		oldState.setColor(line.getColor());
+		//oldState = line.clone();
 		
 		line.getStartPoint().setX(newState.getStartPoint().getX());
 		line.getStartPoint().setY(newState.getStartPoint().getY());
